@@ -90,7 +90,6 @@
       color: var(--accent);
     }
 
-    /* Tombol Login di Navbar */
     .btn-login-nav {
       background: transparent;
       color: var(--accent);
@@ -193,7 +192,18 @@
       color: var(--accent);
     }
 
-    /* Info Box (Mission Brief) */
+    .btn-danger {
+      background: rgba(239, 68, 68, 0.15);
+      color: #f87171;
+      border: 1px solid rgba(239, 68, 68, 0.4);
+    }
+
+    .btn-danger:hover {
+      background: #ef4444;
+      color: #fff;
+    }
+
+    /* Info Box */
     .brief-card {
       background: var(--bg-card);
       border: 1px solid var(--border);
@@ -345,45 +355,107 @@
       font-size: 0.92rem;
     }
 
-    /* Table Section */
-    .search-box {
+    /* Dashboard Admin */
+    #adminDashboard {
+      display: none;
+      max-width: 1150px;
+      margin: auto;
+      padding: 2.5rem 1.5rem 4rem;
+    }
+
+    .dashboard-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .dashboard-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      gap: 1.5rem;
+      align-items: start;
+    }
+
+    .panel-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+    }
+
+    .panel-card h3 {
+      color: var(--accent);
+      font-size: 1rem;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .form-group {
+      margin-bottom: 1rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
       width: 100%;
-      max-width: 380px;
-      padding: 0.7rem 1rem;
+      padding: 0.7rem 0.9rem;
       border-radius: 6px;
       border: 1px solid var(--border);
-      background: var(--bg-card);
+      background: var(--bg-dark);
       color: var(--text-main);
-      margin-bottom: 1.25rem;
       font-size: 0.9rem;
+      outline: none;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--accent);
     }
 
     .table-wrapper {
       overflow-x: auto;
-      background: var(--bg-card);
+      background: var(--bg-dark);
       border: 1px solid var(--border);
-      border-radius: 10px;
+      border-radius: 8px;
     }
 
     table {
       width: 100%;
       border-collapse: collapse;
-      min-width: 600px;
+      min-width: 540px;
     }
 
     th, td {
-      padding: 1rem;
+      padding: 0.85rem;
       text-align: left;
       border-bottom: 1px solid var(--border);
-      font-size: 0.9rem;
+      font-size: 0.86rem;
     }
 
     th {
-      background: rgba(10, 25, 47, 0.8);
+      background: rgba(17, 34, 64, 0.9);
       color: var(--accent);
       text-transform: uppercase;
-      font-size: 0.78rem;
-      letter-spacing: 0.5px;
+      font-size: 0.74rem;
     }
 
     tr:last-child td {
@@ -393,19 +465,25 @@
     .badge-ok {
       background: rgba(34, 197, 94, 0.15);
       color: #4ade80;
-      padding: 0.25rem 0.6rem;
+      padding: 0.2rem 0.55rem;
       border-radius: 99px;
-      font-size: 0.78rem;
+      font-size: 0.75rem;
       font-weight: 600;
     }
 
     .badge-warn {
       background: rgba(249, 115, 22, 0.15);
       color: var(--accent);
-      padding: 0.25rem 0.6rem;
+      padding: 0.2rem 0.55rem;
       border-radius: 99px;
-      font-size: 0.78rem;
+      font-size: 0.75rem;
       font-weight: 600;
+    }
+
+    .btn-sm {
+      padding: 0.35rem 0.65rem;
+      font-size: 0.75rem;
+      border-radius: 5px;
     }
 
     /* Modal Login */
@@ -445,7 +523,6 @@
       color: var(--text-muted);
       font-size: 1.5rem;
       cursor: pointer;
-      transition: color 0.2s;
     }
 
     .modal-close:hover {
@@ -461,42 +538,6 @@
       color: var(--text-muted);
       font-size: 0.85rem;
       margin-bottom: 1.5rem;
-    }
-
-    .form-group {
-      margin-bottom: 1rem;
-    }
-
-    .form-group label {
-      display: block;
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--text-muted);
-      margin-bottom: 0.4rem;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-    }
-
-    .form-group input {
-      width: 100%;
-      padding: 0.75rem 1rem;
-      border-radius: 6px;
-      border: 1px solid var(--border);
-      background: var(--bg-dark);
-      color: var(--text-main);
-      font-size: 0.9rem;
-      outline: none;
-      transition: border-color 0.2s;
-    }
-
-    .form-group input:focus {
-      border-color: var(--accent);
-    }
-
-    .btn-submit {
-      width: 100%;
-      margin-top: 0.75rem;
-      text-align: center;
     }
 
     .login-msg {
@@ -545,9 +586,8 @@
     }
 
     @media (max-width: 850px) {
-      .hero {
+      .hero, .dashboard-grid {
         grid-template-columns: 1fr;
-        padding-top: 2.5rem;
       }
       .stats-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -567,12 +607,11 @@
         <span class="brand-badge">BPBD</span>
         <span>BPBD KAB. JEMBER</span>
       </a>
-      <nav>
+      <nav id="publicNav">
         <a href="#tentang">TENTANG</a>
         <a href="#pilar">PILAR</a>
-        <a href="#informasi">DATA & SKOR</a>
         <a href="#kontak">KONTAK</a>
-        <button class="btn-login-nav" onclick="openLoginModal()">LOGIN</button>
+        <button class="btn-login-nav" id="navAuthBtn" onclick="openLoginModal()">LOGIN</button>
       </nav>
     </div>
   </header>
@@ -586,133 +625,209 @@
       <form id="loginForm" onsubmit="handleLogin(event)">
         <div class="form-group">
           <label for="username">Username / NIP</label>
-          <input type="text" id="username" placeholder="Masukkan username atau NIP" required />
+          <input type="text" id="username" placeholder="Contoh: pusdalops.jember" required />
         </div>
         <div class="form-group">
           <label for="password">Password</label>
           <input type="password" id="password" placeholder="Masukkan password" required />
         </div>
-        <button type="submit" class="btn btn-primary btn-submit">MASUK</button>
+        <button type="submit" class="btn btn-primary" style="width:100%;">MASUK KE DASHBOARD</button>
         <div class="login-msg" id="loginMsg"></div>
       </form>
     </div>
   </div>
 
-  <!-- Hero Section -->
-  <div class="hero">
-    <div>
-      <div class="hero-tag">PUSAT INFORMASI & KESIAPSIAGAAN</div>
-      <h1>BPBD KABUPATEN <span>JEMBER</span></h1>
-      <div class="hero-subtitle">
-        <strong>TANGGUH & SIGAP BENCANA</strong>
-        Sinergi Berintegritas, Kolaborasi Tanpa Batas untuk Kabupaten Jember yang Aman dan Tangguh.
+  <!-- Portal Publik -->
+  <div id="publicPortal">
+    <!-- Hero Section -->
+    <div class="hero">
+      <div>
+        <div class="hero-tag">PUSAT INFORMASI & KESIAPSIAGAAN</div>
+        <h1>BPBD KABUPATEN <span>JEMBER</span></h1>
+        <div class="hero-subtitle">
+          <strong>TANGGUH & SIGAP BENCANA</strong>
+          Sinergi Berintegritas, Kolaborasi Tanpa Batas untuk Kabupaten Jember yang Aman dan Tangguh.
+        </div>
+        <div class="btn-group">
+          <a href="#pilar" class="btn btn-primary">LIHAT LAYANAN & PILAR</a>
+          <button class="btn btn-outline" onclick="openLoginModal()">PANEL PETUGAS</button>
+        </div>
       </div>
-      <div class="btn-group">
-        <a href="#pilar" class="btn btn-primary">LIHAT LAYANAN & PILAR</a>
-        <a href="#informasi" class="btn btn-outline">DATA & INFORMASI</a>
+
+      <div class="brief-card">
+        <h3>Pusat Komando (Pusdalops)</h3>
+        <div class="brief-grid">
+          <div class="brief-item">
+            <small>Wilayah Kerja</small>
+            <span>31 Kecamatan</span>
+          </div>
+          <div class="brief-item">
+            <small>Lokasi Kantor</small>
+            <span>Kab. Jember, Jatim</span>
+          </div>
+          <div class="brief-item">
+            <small>Layanan Darurat</small>
+            <span>Siaga 24 Jam</span>
+          </div>
+          <div class="brief-item">
+            <small>Fokus Utama</small>
+            <span>Mitigasi & Evakuasi</span>
+          </div>
+        </div>
+        <div class="status-box">
+          <strong id="publicStatusText">STATUS: SIAGA AKTIF</strong>
+          <small>Pemantauan Cuaca & Kebencanaan Harian</small>
+        </div>
       </div>
     </div>
 
-    <div class="brief-card">
-      <h3>Pusat Komando (Pusdalops)</h3>
-      <div class="brief-grid">
-        <div class="brief-item">
-          <small>Wilayah Kerja</small>
-          <span>31 Kecamatan</span>
+    <!-- Bar Statistik -->
+    <div class="stats-bar">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <h2>31</h2>
+          <p>Kecamatan</p>
         </div>
-        <div class="brief-item">
-          <small>Lokasi Kantor</small>
-          <span>Kab. Jember, Jatim</span>
+        <div class="stat-item">
+          <h2>24/7</h2>
+          <p>Pusdalops Siaga</p>
         </div>
-        <div class="brief-item">
-          <small>Layanan Darurat</small>
-          <span>Siaga 24 Jam</span>
+        <div class="stat-item">
+          <h2>3</h2>
+          <p>Pilar Fase</p>
         </div>
-        <div class="brief-item">
-          <small>Fokus Utama</small>
-          <span>Mitigasi & Evakuasi</span>
+        <div class="stat-item">
+          <h2>TRC</h2>
+          <p>Tim Reaksi Cepat</p>
         </div>
-      </div>
-      <div class="status-box">
-        <strong>STATUS: SIAGA AKTIF</strong>
-        <small>Pemantauan Cuaca & Kebencanaan Harian</small>
       </div>
     </div>
+
+    <!-- Tentang -->
+    <section id="tentang">
+      <div class="section-header">
+        <small>Tentang Kami</small>
+        <h2>Komitmen Kesiapsiagaan Kabupaten Jember</h2>
+        <p>
+          Badan Penanggulangan Bencana Daerah (BPBD) Kabupaten Jember hadir sebagai koordinator utama dalam pencegahan, kesiapsiagaan, tanggap darurat, serta rehabilitasi dan rekonstruksi pascabencana di wilayah Kabupaten Jember.
+        </p>
+      </div>
+
+      <div class="cards-grid">
+        <div class="card">
+          <h3>Tim Reaksi Cepat (TRC)</h3>
+          <p>Personel lapangan terlatih untuk penanganan darurat, evakuasi, water rescue, serta asesmen cepat di lokasi terdampak.</p>
+        </div>
+        <div class="card">
+          <h3>Pusdalops & TI</h3>
+          <p>Pengelolaan data kebencanaan, pemantauan sistem peringatan dini (EWS), komunikasi radio, dan pelaporan situasi real-time.</p>
+        </div>
+        <div class="card">
+          <h3>Logistik & Peralatan</h3>
+          <p>Manajemen pergudangan, distribusi bantuan kemanusiaan, serta pemeliharaan armada dan peralatan taktis kebencanaan.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tiga Pilar -->
+    <section id="pilar">
+      <div class="section-header">
+        <small>Alur Operasional</small>
+        <h2>Tiga Pilar Penanggulangan Bencana</h2>
+      </div>
+
+      <div class="cards-grid">
+        <div class="card">
+          <div class="card-num">01</div>
+          <h3>Pra-Bencana</h3>
+          <p>Edukasi masyarakat, pembentukan desa tangguh bencana (Destana), pemetaan rawan bencana, dan pemantauan EWS.</p>
+        </div>
+        <div class="card">
+          <div class="card-num">02</div>
+          <h3>Tanggap Darurat</h3>
+          <p>Penyelamatan korban, pendirian posko darurat, pemenuhan kebutuhan dasar pengungsi, dan koordinasi lintas sektor.</p>
+        </div>
+        <div class="card">
+          <div class="card-num">03</div>
+          <h3>Pasca-Bencana</h3>
+          <p>Pengkajian kebutuhan pascabencana (Jitupasna), pemulihan infrastruktur vital, dan pendampingan pemulihan ekonomi warga.</p>
+        </div>
+      </div>
+    </section>
   </div>
 
-  <!-- Bar Statistik -->
-  <div class="stats-bar">
-    <div class="stats-grid">
-      <div class="stat-item">
-        <h2>31</h2>
-        <p>Kecamatan</p>
+  <!-- Dashboard Admin Pusdalops -->
+  <main id="adminDashboard">
+    <div class="dashboard-top">
+      <div>
+        <div class="hero-tag" style="margin-bottom:0.25rem;">PANEL INTERNAL PUSDALOPS</div>
+        <h2 style="font-size:1.5rem;">Selamat datang, <span id="adminUserLabel" style="color:var(--accent);">Petugas</span></h2>
       </div>
-      <div class="stat-item">
-        <h2>24/7</h2>
-        <p>Pusdalops Siaga</p>
+      <div style="display:flex; gap:0.75rem; align-items:center; flex-wrap:wrap;">
+        <select id="statusSelect" onchange="updateStatusSiaga()" style="padding:0.55rem 0.8rem; border-radius:6px; border:1px solid var(--border); background:var(--bg-dark); color:var(--text-main); font-weight:600;">
+          <option value="NORMAL">Status: NORMAL</option>
+          <option value="WASPADA">Status: WASPADA</option>
+          <option value="SIAGA AKTIF" selected>Status: SIAGA AKTIF</option>
+          <option value="AWAS">Status: AWAS</option>
+        </select>
+        <button class="btn btn-danger" onclick="handleLogout()">LOGOUT</button>
       </div>
-      <div class="stat-item">
-        <h2>3</h2>
-        <p>Pilar Fase</p>
-      </div>
-      <div class="stat-item">
-        <h2>TRC</h2>
-        <p>Tim Reaksi Cepat</p>
-      </div>
-    </div>
-  </div>
-
-  <!-- Tentang -->
-  <section id="tentang">
-    <div class="section-header">
-      <small>Tentang Kami</small>
-      <h2>Komitmen Kesiapsiagaan Kabupaten Jember</h2>
-      <p>
-        Badan Penanggulangan Bencana Daerah (BPBD) Kabupaten Jember hadir sebagai koordinator utama dalam pencegahan, kesiapsiagaan, tanggap darurat, serta rehabilitasi dan rekonstruksi pascabencana di wilayah Kabupaten Jember.
-      </p>
     </div>
 
-    <div class="cards-grid">
-      <div class="card">
-        <h3>Tim Reaksi Cepat (TRC)</h3>
-        <p>Personel lapangan terlatih untuk penanganan darurat, evakuasi, water rescue, serta asesmen cepat di lokasi terdampak.</p>
+    <div class="dashboard-grid">
+      <!-- Form Input Laporan -->
+      <div class="panel-card">
+        <h3>Input Laporan Kejadian</h3>
+        <form id="reportForm" onsubmit="addReport(event)">
+          <div class="form-group">
+            <label for="kecamatan">Kecamatan</label>
+            <input type="text" id="kecamatan" placeholder="Contoh: Kaliwates / Ambulu" required />
+          </div>
+          <div class="form-group">
+            <label for="jenisBencana">Jenis Kejadian</label>
+            <select id="jenisBencana" required>
+              <option value="Banjir">Banjir</option>
+              <option value="Tanah Longsor">Tanah Longsor</option>
+              <option value="Pohon Tumbang">Pohon Tumbang</option>
+              <option value="Angin Kencang">Angin Kencang</option>
+              <option value="Kebakaran">Kebakaran</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="statusLaporan">Status Penanganan</label>
+            <select id="statusLaporan">
+              <option value="Dalam Penanganan">Dalam Penanganan</option>
+              <option value="Selesai">Selesai</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="catatan">Catatan Singkat</label>
+            <textarea id="catatan" rows="3" placeholder="Dampak, TRC yang turun, atau kebutuhan logistik"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">SIMPAN LAPORAN</button>
+        </form>
       </div>
-      <div class="card">
-        <h3>Pusdalops & TI</h3>
-        <p>Pengelolaan data kebencanaan, pemantauan sistem peringatan dini (EWS), komunikasi radio, dan pelaporan situasi real-time.</p>
-      </div>
-      <div class="card">
-        <h3>Logistik & Peralatan</h3>
-        <p>Manajemen pergudangan, distribusi bantuan kemanusiaan, serta pemeliharaan armada dan peralatan taktis kebencanaan.</p>
-      </div>
-    </div>
-  </section>
 
-  <!-- Tiga Pilar -->
-  <section id="pilar">
-    <div class="section-header">
-      <small>Alur Operasional</small>
-      <h2>Tiga Pilar Penanggulangan Bencana</h2>
-    </div>
-
-    <div class="cards-grid">
-      <div class="card">
-        <div class="card-num">01</div>
-        <h3>Pra-Bencana</h3>
-        <p>Edukasi masyarakat, pembentukan desa tangguh bencana (Destana), pemetaan rawan bencana, dan pemantauan EWS.</p>
-      </div>
-      <div class="card">
-        <div class="card-num">02</div>
-        <h3>Tanggap Darurat</h3>
-        <p>Penyelamatan korban, pendirian posko darurat, pemenuhan kebutuhan dasar pengungsi, dan koordinasi lintas sektor.</p>
-      </div>
-      <div class="card">
-        <div class="card-num">03</div>
-        <h3>Pasca-Bencana</h3>
-        <p>Pengkajian kebutuhan pascabencana (Jitupasna), pemulihan infrastruktur vital, dan pendampingan pemulihan ekonomi warga.</p>
+      <!-- Tabel Laporan Internal -->
+      <div class="panel-card">
+        <h3>Rekap Laporan Kejadian (<span id="reportCount">0</span>)</h3>
+        <div class="table-wrapper">
+          <table id="reportTable">
+            <thead>
+              <tr>
+                <th>Waktu</th>
+                <th>Kecamatan</th>
+                <th>Kejadian</th>
+                <th>Status</th>
+                <th>Aksi</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
       </div>
     </div>
-  </section>
+  </main>
 
   <!-- Footer -->
   <footer id="kontak">
@@ -731,7 +846,7 @@
         <h4>NAVIGASI</h4>
         <a href="#tentang">Tentang</a>
         <a href="#pilar">Tiga Pilar</a>
-        <a href="#informasi">Data & Informasi</a>
+        <a href="#" onclick="openLoginModal(); return false;">Login Petugas</a>
       </div>
     </div>
     <div class="footer-bottom">
@@ -740,16 +855,14 @@
   </footer>
 
   <script>
-    function filterTable() {
-      const input = document.getElementById("searchInput").value.toLowerCase();
-      const rows = document.querySelectorAll("#infoTable tbody tr");
-      rows.forEach(row => {
-        const text = row.innerText.toLowerCase();
-        row.style.display = text.includes(input) ? "" : "none";
-      });
-    }
+    const STORAGE_KEY = "bpbd_jember_reports_v1";
+    const STATUS_KEY = "bpbd_jember_status_v1";
 
-    // Fungsi Modal Login
+    let reports = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null") || [
+      { id: 1, time: "08:15", kecamatan: "Ambulu", jenis: "Banjir", status: "Dalam Penanganan", catatan: "TRC & perahu karet siaga" },
+      { id: 2, time: "10:40", kecamatan: "Panti", jenis: "Tanah Longsor", status: "Selesai", catatan: "Pembersihan material selesai" }
+    ];
+
     function openLoginModal() {
       document.getElementById("loginModal").classList.add("active");
     }
@@ -760,25 +873,120 @@
     }
 
     function handleOutsideClick(event) {
-      if (event.target.id === "loginModal") {
-        closeLoginModal();
-      }
+      if (event.target.id === "loginModal") closeLoginModal();
     }
 
     function handleLogin(event) {
       event.preventDefault();
-      const user = document.getElementById("username").value;
+      const user = document.getElementById("username").value.trim();
       const msg = document.getElementById("loginMsg");
 
-      // Simulasi respon login (ganti dengan integrasi backend/API jika sudah ada)
       msg.style.display = "block";
       msg.style.color = "#4ade80";
-      msg.textContent = `Login berhasil sebagai ${user}. Mengalihkan...`;
+      msg.textContent = `Login berhasil sebagai ${user}. Membuka dashboard...`;
 
       setTimeout(() => {
         closeLoginModal();
+        showDashboard(user);
         document.getElementById("loginForm").reset();
-      }, 1200);
+      }, 700);
+    }
+
+    function showDashboard(username) {
+      document.getElementById("publicPortal").style.display = "none";
+      document.getElementById("adminDashboard").style.display = "block";
+      document.getElementById("adminUserLabel").textContent = username;
+
+      const btn = document.getElementById("navAuthBtn");
+      btn.textContent = "LOGOUT";
+      btn.onclick = handleLogout;
+
+      renderReports();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function handleLogout() {
+      document.getElementById("adminDashboard").style.display = "none";
+      document.getElementById("publicPortal").style.display = "block";
+
+      const btn = document.getElementById("navAuthBtn");
+      btn.textContent = "LOGIN";
+      btn.onclick = openLoginModal;
+    }
+
+    function updateStatusSiaga() {
+      const val = document.getElementById("statusSelect").value;
+      localStorage.setItem(STATUS_KEY, val);
+      document.getElementById("publicStatusText").textContent = `STATUS: ${val}`;
+    }
+
+    function saveReports() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(reports));
+    }
+
+    function addReport(event) {
+      event.preventDefault();
+      const now = new Date();
+      const time = now.toTimeString().slice(0, 5);
+
+      const newReport = {
+        id: Date.now(),
+        time,
+        kecamatan: document.getElementById("kecamatan").value.trim(),
+        jenis: document.getElementById("jenisBencana").value,
+        status: document.getElementById("statusLaporan").value,
+        catatan: document.getElementById("catatan").value.trim()
+      };
+
+      reports.unshift(newReport);
+      saveReports();
+      renderReports();
+      document.getElementById("reportForm").reset();
+    }
+
+    function toggleStatus(id) {
+      reports = reports.map(r =>
+        r.id === id
+          ? { ...r, status: r.status === "Selesai" ? "Dalam Penanganan" : "Selesai" }
+          : r
+      );
+      saveReports();
+      renderReports();
+    }
+
+    function deleteReport(id) {
+      reports = reports.filter(r => r.id !== id);
+      saveReports();
+      renderReports();
+    }
+
+    function renderReports() {
+      const tbody = document.querySelector("#reportTable tbody");
+      document.getElementById("reportCount").textContent = reports.length;
+      tbody.innerHTML = "";
+
+      reports.forEach(r => {
+        const badgeClass = r.status === "Selesai" ? "badge-ok" : "badge-warn";
+        const tr = document.createElement("tr");
+        tr.innerHTML = `
+          <td>${r.time}</td>
+          <td><strong>${r.kecamatan}</strong><br><small style="color:var(--text-muted);">${r.catatan || "-"}</small></td>
+          <td>${r.jenis}</td>
+          <td><span class="${badgeClass}">${r.status}</span></td>
+          <td style="white-space:nowrap;">
+            <button class="btn btn-outline btn-sm" onclick="toggleStatus(${r.id})">Ubah</button>
+            <button class="btn btn-danger btn-sm" onclick="deleteReport(${r.id})">Hapus</button>
+          </td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    // Sinkronkan status tersimpan saat halaman dimuat
+    const savedStatus = localStorage.getItem(STATUS_KEY);
+    if (savedStatus) {
+      document.getElementById("statusSelect").value = savedStatus;
+      document.getElementById("publicStatusText").textContent = `STATUS: ${savedStatus}`;
     }
   </script>
 </body>
